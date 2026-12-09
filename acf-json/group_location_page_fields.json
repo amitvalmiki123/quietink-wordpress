@@ -1,0 +1,159 @@
+{
+    "key": "group_location_page_fields",
+    "title": "Location Page Fields",
+    "fields": [
+        {
+            "key": "field_location_tab_hero",
+            "label": "Inner Hero",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_location_banner_image",
+            "label": "Hero Banner Image",
+            "name": "location_banner_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_location_hero_heading",
+            "label": "Hero Heading",
+            "name": "location_hero_heading",
+            "type": "text",
+            "default_value": "Our <span>Locations</span>"
+        },
+        {
+            "key": "field_location_breadcrumb_label",
+            "label": "Breadcrumb Label",
+            "name": "location_breadcrumb_label",
+            "type": "text",
+            "default_value": "Find Our Studios"
+        },
+        {
+            "key": "field_location_banner_cta_link_1",
+            "label": "Banner CTA Link 1",
+            "name": "banner_cta_link_1",
+            "type": "text",
+            "default_value": "https://www.instagram.com/quietinkstudio/"
+        },
+        {
+            "key": "field_location_banner_cta_label_1",
+            "label": "Banner CTA Label 1",
+            "name": "banner_cta_label_1",
+            "type": "text",
+            "default_value": "Talk To Us on Instagram →"
+        },
+        {
+            "key": "field_location_banner_cta_link_2",
+            "label": "Banner CTA Link 2",
+            "name": "banner_cta_link_2",
+            "type": "text",
+            "default_value": "https://wa.me/message/IN66UKRMLTTMO1"
+        },
+        {
+            "key": "field_location_banner_cta_label_2",
+            "label": "Banner CTA Label 2",
+            "name": "banner_cta_label_2",
+            "type": "text",
+            "default_value": "Talk To Us on Whatsapp →"
+        },
+        {
+            "key": "field_location_tab_directory",
+            "label": "Studios Directory",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_location_section_label",
+            "label": "Directory Eyebrow Label",
+            "name": "location_section_label",
+            "type": "text",
+            "default_value": "Find Us"
+        },
+        {
+            "key": "field_location_section_title",
+            "label": "Directory Section Title",
+            "name": "location_section_title",
+            "type": "text",
+            "default_value": "Visit Bali's Premium Tattoo Havens"
+        },
+        {
+            "key": "field_location_section_subtitle",
+            "label": "Directory Section Subtitle",
+            "name": "location_section_subtitle",
+            "type": "textarea",
+            "default_value": "Quiet Ink Studio operates four state-of-the-art tattoo facilities across Bali's primary hubs. Each location has its own signature creative vibe, while maintaining identical clinical safety protocols, award-winning artists, and exceptional customer service.",
+            "rows": 3
+        },
+        {
+            "key": "field_location_studio_locations",
+            "label": "Studio Locations List",
+            "name": "studio_locations",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Studio Location",
+            "sub_fields": [
+                {
+                    "key": "field_location_studio_name",
+                    "label": "Studio Name",
+                    "name": "studio_name",
+                    "type": "text"
+                },
+                {
+                    "key": "field_location_studio_tagline",
+                    "label": "Studio Tagline",
+                    "name": "studio_tagline",
+                    "type": "text"
+                },
+                {
+                    "key": "field_location_studio_address",
+                    "label": "Studio Address",
+                    "name": "studio_address",
+                    "type": "text"
+                },
+                {
+                    "key": "field_location_studio_hours",
+                    "label": "Studio Hours (e.g. 10:00 AM - 08:00 PM)",
+                    "name": "studio_hours",
+                    "type": "text"
+                },
+                {
+                    "key": "field_location_studio_whatsapp_url",
+                    "label": "Studio WhatsApp URL Link",
+                    "name": "studio_whatsapp_url",
+                    "type": "text"
+                },
+                {
+                    "key": "field_location_studio_whatsapp_display",
+                    "label": "Studio WhatsApp Display Text",
+                    "name": "studio_whatsapp_display",
+                    "type": "text"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/template-location.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1780910000
+}
