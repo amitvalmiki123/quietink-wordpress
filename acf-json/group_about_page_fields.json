@@ -1,0 +1,150 @@
+{
+    "key": "group_about_page_fields",
+    "title": "About Page Fields",
+    "fields": [
+        {
+            "key": "field_about_tab_hero",
+            "label": "Inner Hero",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_about_banner_image",
+            "label": "Hero Banner Image",
+            "name": "about_banner_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_about_hero_heading",
+            "label": "Hero Heading",
+            "name": "about_hero_heading",
+            "type": "text",
+            "default_value": "About <span>Quiet Ink</span>"
+        },
+        {
+            "key": "field_about_breadcrumb_label",
+            "label": "Breadcrumb Label",
+            "name": "about_breadcrumb_label",
+            "type": "text",
+            "default_value": "About Us"
+        },
+        {
+            "key": "field_about_banner_cta_link_1",
+            "label": "Banner CTA Link 1",
+            "name": "banner_cta_link_1",
+            "type": "text",
+            "default_value": "https://www.instagram.com/quietinkstudio/"
+        },
+        {
+            "key": "field_about_banner_cta_label_1",
+            "label": "Banner CTA Label 1",
+            "name": "banner_cta_label_1",
+            "type": "text",
+            "default_value": "Talk To Us on Instagram →"
+        },
+        {
+            "key": "field_about_banner_cta_link_2",
+            "label": "Banner CTA Link 2",
+            "name": "banner_cta_link_2",
+            "type": "text",
+            "default_value": "https://wa.me/message/IN66UKRMLTTMO1"
+        },
+        {
+            "key": "field_about_banner_cta_label_2",
+            "label": "Banner CTA Label 2",
+            "name": "banner_cta_label_2",
+            "type": "text",
+            "default_value": "Talk To Us on Whatsapp →"
+        },
+        {
+            "key": "field_about_tab_story",
+            "label": "Story Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_about_story_image",
+            "label": "Story Section Image",
+            "name": "about_story_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_about_story_label",
+            "label": "Story Eyebrow Label",
+            "name": "about_story_label",
+            "type": "text",
+            "default_value": "Our Journey"
+        },
+        {
+            "key": "field_about_story_title",
+            "label": "Story Section Title",
+            "name": "about_story_title",
+            "type": "text",
+            "default_value": "The Story Behind the Masterpieces"
+        },
+        {
+            "key": "field_about_story_para1",
+            "label": "Story Content",
+            "name": "about_story_para1",
+            "type": "textarea",
+            "default_value": "Our vision for <a href=\"/best-tattoo-studio-bali/\">Quiet Ink Studio</a> is to be a veritable sanctuary for travellers and residents in Bali looking to get a tattoo as well as <a href=\"/tattoos-bali/\">international and local artists</a> wanting to showcase their skills. Nestled along the Canggu Cut Through, we have created a retreat for you to chill and unwind while expert tattooists from here and around the world turn what your mind's eye sees into reality. Our in-house team specialises in realism, black and grey, Japanese, and fine-line tattoos. But with the masters from across the globe visiting us and the skilled locals we can call on a moment's notice, we can pretty much do anything you can imagine. With us, you will get the safest, cleanest, and most stress-free tattoo experience. Let us be your <a href=\"/best-tattoo-parlour-bali/\">ultimate stopover in Bali</a>. Get in touch with us.",
+            "rows": 6
+        },
+        {
+            "key": "field_about_story_cta_url",
+            "label": "Story CTA Button URL",
+            "name": "about_story_cta_url",
+            "type": "url",
+            "default_value": "https://www.instagram.com/quietinkstudio/"
+        },
+        {
+            "key": "field_about_story_cta_label",
+            "label": "Story CTA Button Label",
+            "name": "about_story_cta_label",
+            "type": "text",
+            "default_value": "Get In Touch"
+        },
+        {
+            "key": "field_about_story_cta_url_two",
+            "label": "Story CTA Button URL Two",
+            "name": "about_story_cta_url_two",
+            "type": "url",
+            "default_value": "https://www.instagram.com/quietinkstudio/"
+        },
+        {
+            "key": "field_about_story_cta_label_two",
+            "label": "Story CTA Button Label Two",
+            "name": "about_story_cta_label_two",
+            "type": "text",
+            "default_value": "Get In Touch"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/template-about.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1780910000
+}

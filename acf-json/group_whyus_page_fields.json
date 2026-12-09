@@ -1,0 +1,159 @@
+{
+    "key": "group_whyus_page_fields",
+    "title": "Why Choose Us Page Fields",
+    "fields": [
+        {
+            "key": "field_whyus_tab_hero",
+            "label": "Inner Hero",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_whyus_banner_image",
+            "label": "Hero Banner Image",
+            "name": "whyus_banner_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_whyus_hero_heading",
+            "label": "Hero Heading",
+            "name": "whyus_hero_heading",
+            "type": "text",
+            "default_value": "Why <span>Choose Us</span>"
+        },
+        {
+            "key": "field_whyus_breadcrumb_label",
+            "label": "Breadcrumb Label",
+            "name": "whyus_breadcrumb_label",
+            "type": "text",
+            "default_value": "The Quiet Ink Difference"
+        },
+        {
+            "key": "field_whyus_banner_cta_link_1",
+            "label": "Banner CTA Link 1",
+            "name": "banner_cta_link_1",
+            "type": "text",
+            "default_value": "https://www.instagram.com/quietinkstudio/"
+        },
+        {
+            "key": "field_whyus_banner_cta_label_1",
+            "label": "Banner CTA Label 1",
+            "name": "banner_cta_label_1",
+            "type": "text",
+            "default_value": "Talk To Us on Instagram →"
+        },
+        {
+            "key": "field_whyus_banner_cta_link_2",
+            "label": "Banner CTA Link 2",
+            "name": "banner_cta_link_2",
+            "type": "text",
+            "default_value": "https://wa.me/message/IN66UKRMLTTMO1"
+        },
+        {
+            "key": "field_whyus_banner_cta_label_2",
+            "label": "Banner CTA Label 2",
+            "name": "banner_cta_label_2",
+            "type": "text",
+            "default_value": "Talk To Us on Whatsapp →"
+        },
+        {
+            "key": "field_whyus_tab_comparison",
+            "label": "Comparison Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_whyus_comparison_label",
+            "label": "Comparison Eyebrow Label",
+            "name": "comparison_label",
+            "type": "text",
+            "default_value": "The Distinction"
+        },
+        {
+            "key": "field_whyus_comparison_title",
+            "label": "Comparison Title",
+            "name": "comparison_title",
+            "type": "text",
+            "default_value": "The Quiet Ink Experience vs. Standard Shops"
+        },
+        {
+            "key": "field_whyus_comparison_subtitle",
+            "label": "Comparison Subtitle",
+            "name": "comparison_subtitle",
+            "type": "textarea",
+            "default_value": "Getting tattooed shouldn't feel like a gamble. We have elevated our studio standards to provide a luxury experience that prioritizes your comfort, style, and absolute health safety.",
+            "rows": 2
+        },
+        {
+            "key": "field_whyus_quiet_ink_advantages",
+            "label": "Quiet Ink Studio Advantages List",
+            "name": "quiet_ink_advantages",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Advantage",
+            "sub_fields": [
+                {
+                    "key": "field_whyus_advantage_title",
+                    "label": "Advantage Title",
+                    "name": "advantage_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_whyus_advantage_description",
+                    "label": "Advantage Description",
+                    "name": "advantage_description",
+                    "type": "textarea",
+                    "rows": 2
+                }
+            ]
+        },
+        {
+            "key": "field_whyus_standard_shop_disadvantages",
+            "label": "Standard Shop Disadvantages List",
+            "name": "standard_shop_disadvantages",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Disadvantage",
+            "sub_fields": [
+                {
+                    "key": "field_whyus_disadvantage_title",
+                    "label": "Disadvantage Title",
+                    "name": "disadvantage_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_whyus_disadvantage_description",
+                    "label": "Disadvantage Description",
+                    "name": "disadvantage_description",
+                    "type": "textarea",
+                    "rows": 2
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/template-why-us.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1780910000
+}

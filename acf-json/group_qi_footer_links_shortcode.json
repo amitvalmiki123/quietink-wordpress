@@ -1,0 +1,35 @@
+{
+	"key": "group_qi_footer_links_shortcode",
+	"title": "Footer Link Directory (WPCode)",
+	"fields": [
+		{
+			"key": "field_qi_footer_links_shortcode",
+			"label": "Footer Dropdown Shortcode",
+			"name": "footer_service_links_shortcode",
+			"type": "text",
+			"instructions": "Paste the WPCode HTML snippet shortcode here, e.g. [wpcode id=\"123\"]. Leave blank to use the built-in PHP link directory.",
+			"required": 0,
+			"default_value": "",
+			"placeholder": "[wpcode id=\"123\"]",
+			"prepend": "",
+			"append": ""
+		}
+	],
+	"location": [
+		[
+			{
+				"param": "options_page",
+				"operator": "==",
+				"value": "theme-global-settings"
+			}
+		]
+	],
+	"menu_order": 0,
+	"position": "normal",
+	"style": "default",
+	"label_placement": "top",
+	"instruction_placement": "label",
+	"hide_on_screen": "",
+	"active": true,
+	"modified": 1795518462
+}

@@ -1,0 +1,82 @@
+{
+    "key": "group_ourwork_page_fields",
+    "title": "Our Work Page Fields",
+    "fields": [
+        {
+            "key": "field_ourwork_tab_images",
+            "label": "Gallery Images",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_ourwork_repeater",
+            "label": "Our Work Gallery Items",
+            "name": "ourwork_repeater",
+            "type": "repeater",
+            "instructions": "Add images for the Our Work portfolio. Assign each image a category — this controls which filter tab it appears under.",
+            "required": 0,
+            "layout": "row",
+            "button_label": "Add Work Item",
+            "sub_fields": [
+                {
+                    "key": "field_ourwork_image",
+                    "label": "Image",
+                    "name": "image",
+                    "type": "image",
+                    "required": 1,
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                },
+                {
+                    "key": "field_ourwork_category",
+                    "label": "Category (Tab)",
+                    "name": "category",
+                    "type": "checkbox",
+                    "instructions": "Tick the style tab this image belongs to. Only tick ONE category per image.",
+                    "required": 1,
+                    "choices": {
+                        "realism": "Realism",
+                        "blackandgrey": "Black and Grey",
+                        "japanese": "Japanese",
+                        "fineline": "Fine Line"
+                    },
+                    "default_value": [],
+                    "allow_custom": 0,
+                    "save_custom": 0,
+                    "layout": "horizontal",
+                    "toggle": 0,
+                    "return_format": "value"
+                },
+                {
+                    "key": "field_ourwork_alt",
+                    "label": "Alt Text",
+                    "name": "alt",
+                    "type": "text",
+                    "instructions": "Describe the image for accessibility / SEO.",
+                    "required": 0
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/template-ourwork.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Fields for the Our Work portfolio page template.",
+    "modified": 1781584697
+}

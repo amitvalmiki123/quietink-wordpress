@@ -1,0 +1,348 @@
+{
+    "key": "group_theme_global_settings_unified",
+    "title": "Theme Global Settings",
+    "fields": [
+		{
+			"key": "field_tgs_tab_top_bar",
+			"label": "Top Bar",
+			"name": "",
+			"type": "tab",
+			"placement": "left",
+			"endpoint": 0
+		},
+		{
+			"key": "field_tgs_enable_top_bar",
+			"label": "Enable Top Announcement Bar",
+			"name": "enable_top_bar",
+			"type": "true_false",
+			"instructions": "Show or hide the announcement bar at the very top of the website.",
+			"required": 0,
+			"default_value": 1,
+			"ui": 1,
+			"ui_on_text": "Enabled",
+			"ui_off_text": "Disabled"
+		},
+		{
+			"key": "field_tgs_top_bar_text",
+			"label": "Announcement Text",
+			"name": "top_bar_text",
+			"type": "text",
+			"instructions": "Enter the text to display in the top announcement bar.",
+			"required": 0,
+			"default_value": "WALK INS WELCOME - 10am to 10pm"
+		},
+		{
+			"key": "field_tgs_top_bar_link",
+			"label": "Announcement Link (Optional)",
+			"name": "top_bar_link",
+			"type": "text",
+			"instructions": "Enter an optional URL if you want the announcement bar to link to a page (e.g. #contact).",
+			"required": 0,
+			"default_value": ""
+		},
+		{
+			"key": "field_tgs_tab_whatsapp",
+			"label": "WhatsApp",
+			"name": "",
+			"type": "tab",
+			"placement": "left",
+			"endpoint": 0
+		},
+		{
+			"key": "field_tgs_floating_whatsapp_url",
+			"label": "Floating WhatsApp URL",
+			"name": "floating_whatsapp_url",
+			"type": "url",
+			"instructions": "Floating WhatsApp button ka link. e.g. https://web.whatsapp.com/send?phone=6285190554335&text=",
+			"required": 0,
+			"default_value": "https://web.whatsapp.com/send?phone=6285190554335&text="
+		},
+        {
+            "key": "field_tgs_tab_header",
+            "label": "Header Settings",
+            "name": "",
+            "type": "tab",
+            "placement": "left",
+            "endpoint": 0
+        },
+        {
+            "key": "field_tgs_header_phone",
+            "label": "Header Phone Number",
+            "name": "header_phone_number",
+            "type": "text",
+            "instructions": "Enter the phone number for the mobile call icon (e.g. +62 812 3456 7890). Leave blank to hide the call icon.",
+            "required": 0,
+            "placeholder": "+62 812 3456 7890",
+            "default_value": ""
+        },
+        {
+            "key": "field_tgs_tab_services",
+            "label": "Global Services",
+            "name": "",
+            "type": "tab",
+            "placement": "left",
+            "endpoint": 0
+        },
+        {
+            "key": "field_tgs_services_repeater",
+            "label": "Services",
+            "name": "services_repeater",
+            "type": "repeater",
+            "required": 0,
+            "layout": "row",
+            "button_label": "Add Service",
+            "sub_fields": [
+                {
+                    "key": "field_tgs_service_name",
+                    "label": "Service Name",
+                    "name": "service_name",
+                    "type": "text",
+                    "required": 1
+                },
+                {
+                    "key": "field_tgs_service_image",
+                    "label": "Service Image",
+                    "name": "service_image",
+                    "type": "image",
+                    "required": 1,
+                    "return_format": "array",
+                    "preview_size": "medium"
+                },
+                {
+                    "key": "field_tgs_service_description",
+                    "label": "Service Description",
+                    "name": "service_description",
+                    "type": "textarea",
+                    "required": 1,
+                    "rows": 3
+                },
+                {
+                    "key": "field_tgs_service_svg_icon",
+                    "label": "SVG Icon Code",
+                    "name": "service_svg_icon",
+                    "type": "textarea",
+                    "instructions": "Paste the SVG code here (without <svg> wrapper - just the path/shape elements)",
+                    "required": 0,
+                    "rows": 3
+                },
+                {
+                    "key": "field_tgs_service_button_label",
+                    "label": "Button Label",
+                    "name": "button_label",
+                    "type": "text",
+                    "required": 0,
+                    "default_value": "Book Now"
+                },
+                {
+                    "key": "field_tgs_service_button_link",
+                    "label": "Button Link",
+                    "name": "button_link",
+                    "type": "text",
+                    "required": 0,
+                    "default_value": "#contact"
+                }
+            ]
+        },
+        {
+            "key": "field_tgs_tab_gallery",
+            "label": "Global Gallery",
+            "name": "",
+            "type": "tab",
+            "placement": "left",
+            "endpoint": 0
+        },
+        {
+            "key": "field_tgs_gallery_repeater",
+            "label": "Gallery Items",
+            "name": "gallery_repeater",
+            "type": "repeater",
+            "required": 0,
+            "layout": "row",
+            "button_label": "Add Gallery Item",
+            "sub_fields": [
+                {
+                    "key": "field_tgs_gallery_image",
+                    "label": "Gallery Item Image",
+                    "name": "image",
+                    "type": "image",
+                    "required": 1,
+                    "return_format": "array",
+                    "preview_size": "medium"
+                },
+                {
+                    "key": "field_tgs_gallery_category",
+                    "label": "Category",
+                    "name": "category",
+                    "type": "select",
+                    "required": 1,
+                    "choices": {
+                        "fineline": "Fine Line",
+                        "realism": "Realism",
+                        "blackwork": "Blackwork",
+                        "geometric": "Geometric"
+                    },
+                    "default_value": "fineline",
+                    "allow_null": 0,
+                    "multiple": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "return_format": "value"
+                },
+                {
+                    "key": "field_tgs_gallery_alt",
+                    "label": "Alt Text",
+                    "name": "alt",
+                    "type": "text",
+                    "required": 0
+                },
+                {
+                    "key": "field_tgs_gallery_istall",
+                    "label": "Is Tall (Masonry)",
+                    "name": "is_tall",
+                    "type": "true_false",
+                    "instructions": "Check this if the image is vertically tall, to create a masonry layout variation.",
+                    "required": 0,
+                    "default_value": 0,
+                    "ui": 1,
+                    "ui_on_text": "Yes",
+                    "ui_off_text": "No"
+                }
+            ]
+        },
+
+        {
+            "key": "field_tgs_tab_contact",
+            "label": "Global Contact",
+            "name": "",
+            "type": "tab",
+            "placement": "left",
+            "endpoint": 0
+        },
+        {
+            "key": "field_tgs_contact_title",
+            "label": "Contact Section Title",
+            "name": "contact_section_title",
+            "type": "text",
+            "default_value": "Get In Touch"
+        },
+        {
+            "key": "field_tgs_contact_description",
+            "label": "Contact Section Description",
+            "name": "contact_section_description",
+            "type": "textarea",
+            "default_value": "Our booking coordinators are standing by to guide you through your conceptual design process.",
+            "rows": 3
+        },
+        {
+            "key": "field_tgs_contact_form_shortcode",
+            "label": "Contact Form Shortcode",
+            "name": "contact_form_shortcode",
+            "type": "text",
+            "instructions": "Enter the shortcode for the contact form (e.g., [contactForm] or [contact-form-7 id='123'])",
+            "default_value": "[contactForm]"
+        },
+        {
+            "key": "field_tgs_contact_image",
+            "label": "Contact Section Image",
+            "name": "contact_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_tgs_tab_map",
+            "label": "Global Map",
+            "name": "",
+            "type": "tab",
+            "placement": "left",
+            "endpoint": 0
+        },
+        {
+            "key": "field_tgs_map_info",
+            "label": "Info",
+            "name": "tgs_map_info",
+            "type": "message",
+            "message": "The Map URL below is used globally across all pages. Update it here and it will automatically appear everywhere.",
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_tgs_map_url",
+            "label": "Map URL / Embed Code",
+            "name": "map_url",
+            "type": "textarea",
+            "instructions": "Paste the Google Maps embed code or iframe URL here. This will be used globally across all pages.",
+            "rows": 4
+        },
+        {
+            "key": "field_tgs_tab_instagram",
+            "label": "Global Instagram",
+            "name": "",
+            "type": "tab",
+            "placement": "left",
+            "endpoint": 0
+        },
+        {
+            "key": "field_tgs_instagram_eyebrow",
+            "label": "Instagram Eyebrow",
+            "name": "instagram_eyebrow",
+            "type": "text",
+            "default_value": "FOLLOW US"
+        },
+        {
+            "key": "field_tgs_instagram_title",
+            "label": "Instagram Title",
+            "name": "instagram_title",
+            "type": "text",
+            "default_value": "Bali's Most Popular Tattoo Studio"
+        },
+        {
+            "key": "field_tgs_instagram_sub",
+            "label": "Instagram Subtitle",
+            "name": "instagram_sub",
+            "type": "textarea",
+            "default_value": "Daily inspiration, fresh ink, and studio life. ",
+            "rows": 2
+        },
+        {
+            "key": "field_tgs_instagram_handle",
+            "label": "Instagram Handle Text",
+            "name": "instagram_handle",
+            "type": "text",
+            "default_value": "@quietinkstudio"
+        },
+        {
+            "key": "field_tgs_instagram_link",
+            "label": "Instagram Profile Link URL",
+            "name": "instagram_link",
+            "type": "text",
+            "default_value": "https://instagram.com/quietinkstudio"
+        },
+        {
+            "key": "field_tgs_instagram_shortcode",
+            "label": "Instagram Feed Shortcode",
+            "name": "instagram_shortcode",
+            "type": "text",
+            "instructions": "Enter the shortcode to display the Instagram grid (e.g. [instagram-feed])",
+            "default_value": "[instagram-feed]"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "theme-global-settings"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Centralized Global Settings for all theme components",
+    "modified": 1780910000
+}

@@ -1,0 +1,113 @@
+{
+    "key": "group_gallery_page_fields",
+    "title": "Gallery Page Fields",
+    "fields": [
+        {
+            "key": "field_gallery_tab_hero",
+            "label": "Inner Hero",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_gallery_banner_image",
+            "label": "Hero Banner Image",
+            "name": "gallery_banner_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_gallery_hero_heading",
+            "label": "Hero Heading",
+            "name": "gallery_hero_heading",
+            "type": "text",
+            "default_value": "Shop <span>Gallery</span>"
+        },
+        {
+            "key": "field_gallery_breadcrumb_label",
+            "label": "Breadcrumb Label",
+            "name": "gallery_breadcrumb_label",
+            "type": "text",
+            "default_value": "Portfolio Gallery"
+        },
+        {
+            "key": "field_gallery_banner_cta_link_1",
+            "label": "Banner CTA Link 1",
+            "name": "banner_cta_link_1",
+            "type": "text",
+            "default_value": "https://www.instagram.com/quietinkstudio/"
+        },
+        {
+            "key": "field_gallery_banner_cta_label_1",
+            "label": "Banner CTA Label 1",
+            "name": "banner_cta_label_1",
+            "type": "text",
+            "default_value": "Talk To Us on Instagram →"
+        },
+        {
+            "key": "field_gallery_banner_cta_link_2",
+            "label": "Banner CTA Link 2",
+            "name": "banner_cta_link_2",
+            "type": "text",
+            "default_value": "https://wa.me/message/IN66UKRMLTTMO1"
+        },
+        {
+            "key": "field_gallery_banner_cta_label_2",
+            "label": "Banner CTA Label 2",
+            "name": "banner_cta_label_2",
+            "type": "text",
+            "default_value": "Talk To Us on Whatsapp →"
+        },
+        {
+            "key": "field_gallery_tab_section",
+            "label": "Gallery Grid",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_gallery_section_label",
+            "label": "Section Eyebrow Label",
+            "name": "gallery_section_label",
+            "type": "text",
+            "default_value": "Masterpieces"
+        },
+        {
+            "key": "field_gallery_section_title",
+            "label": "Section Title",
+            "name": "gallery_section_title",
+            "type": "text",
+            "default_value": "Browse Our Craft"
+        },
+        {
+            "key": "field_gallery_section_subtitle",
+            "label": "Section Subtitle",
+            "name": "gallery_section_subtitle",
+            "type": "textarea",
+            "default_value": "Filter through our fresh creations by style. Click on any high-resolution artwork to zoom in and examine our clean lines and photorealistic detail work.",
+            "rows": 2
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/template-gallery.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1780910000
+}

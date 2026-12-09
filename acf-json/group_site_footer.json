@@ -1,0 +1,203 @@
+{
+	"key": "group_site_footer",
+	"title": "Site Footer",
+	"fields": [
+		{
+			"key": "field_footer_tab_brand",
+			"label": "Brand & Social",
+			"name": "",
+			"type": "tab",
+			"placement": "top",
+			"endpoint": 0
+		},
+		{
+			"key": "field_footer_brand_description",
+			"label": "Brand Description",
+			"name": "footer_brand_description",
+			"type": "textarea",
+			"instructions": "Short tagline shown below the logo in the footer.",
+			"required": 0,
+			"default_value": "Bali's most popular tattoo studio. Premium custom tattoos by world-class artists with thousands of 5-star reviews.",
+			"rows": 3,
+			"new_lines": "br"
+		},
+		{
+			"key": "field_footer_instagram_url",
+			"label": "Instagram URL",
+			"name": "footer_instagram_url",
+			"type": "url",
+			"instructions": "Full URL e.g. https://instagram.com/quietinkstudio",
+			"required": 0,
+			"default_value": "https://instagram.com/quietinkstudio"
+		},
+		{
+			"key": "field_footer_instagram_handle",
+			"label": "Instagram Handle",
+			"name": "footer_instagram_handle",
+			"type": "text",
+			"instructions": "Display handle without the @ symbol.",
+			"required": 0,
+			"default_value": "quietinkstudio"
+		},
+		{
+			"key": "field_footer_tiktok_url",
+			"label": "TikTok URL",
+			"name": "footer_tiktok_url",
+			"type": "url",
+			"instructions": "Full URL e.g. https://tiktok.com/@quietinkstudio",
+			"required": 0,
+			"default_value": "https://tiktok.com/@quietinkstudio"
+		},
+		{
+			"key": "field_footer_tiktok_handle",
+			"label": "TikTok Handle",
+			"name": "footer_tiktok_handle",
+			"type": "text",
+			"instructions": "Display handle without the @ symbol.",
+			"required": 0,
+			"default_value": "quietinkstudio"
+		},
+		{
+			"key": "field_footer_whatsapp_url",
+			"label": "WhatsApp URL",
+			"name": "footer_whatsapp_url",
+			"type": "url",
+			"instructions": "Full WhatsApp link e.g. https://wa.me/message/XXXXXX",
+			"required": 0,
+			"default_value": "https://wa.me/message/IN66UKRMLTTMO1"
+		},
+		{
+			"key": "field_footer_tab_contact",
+			"label": "Contact Info",
+			"name": "",
+			"type": "tab",
+			"placement": "top",
+			"endpoint": 0
+		},
+		{
+			"key": "field_footer_contact_email",
+			"label": "Email Address",
+			"name": "footer_contact_email",
+			"type": "email",
+			"instructions": "Shown as a clickable mailto link.",
+			"required": 0,
+			"default_value": "info@quietinkstudio.com"
+		},
+		{
+			"key": "field_footer_contact_locations",
+			"label": "Locations Text",
+			"name": "footer_contact_locations",
+			"type": "text",
+			"instructions": "e.g. Canggu · Uluwatu · Ubud · Seminyak · Lombok",
+			"required": 0,
+			"default_value": "Canggu · Uluwatu · Ubud · Seminyak · Lombok"
+		},
+		{
+			"key": "field_footer_contact_hours",
+			"label": "Opening Hours",
+			"name": "footer_contact_hours",
+			"type": "text",
+			"instructions": "e.g. Open Daily: 10AM – 10PM",
+			"required": 0,
+			"default_value": "Open Daily: 10AM \u2013 10PM"
+		},
+		{
+			"key": "field_footer_tab_locations",
+			"label": "Location Links",
+			"name": "",
+			"type": "tab",
+			"placement": "top",
+			"endpoint": 0
+		},
+		{
+			"key": "field_footer_location_canggu_url",
+			"label": "Canggu Google Maps URL",
+			"name": "footer_location_canggu_url",
+			"type": "url",
+			"instructions": "Google Maps link for Canggu studio.",
+			"required": 0,
+			"default_value": "https://goo.gl/maps/qYUhPyT88WZbN7Qf9"
+		},
+		{
+			"key": "field_footer_location_uluwatu_url",
+			"label": "Uluwatu Google Maps URL",
+			"name": "footer_location_uluwatu_url",
+			"type": "url",
+			"instructions": "Google Maps link for Uluwatu studio.",
+			"required": 0,
+			"default_value": "https://maps.app.goo.gl/okiUVYD8txJvMtfc6"
+		},
+		{
+			"key": "field_footer_location_seminyak_url",
+			"label": "Seminyak Google Maps URL",
+			"name": "footer_location_seminyak_url",
+			"type": "url",
+			"instructions": "Google Maps link for Seminyak studio.",
+			"required": 0,
+			"default_value": "https://maps.app.goo.gl/vHzT6quady1L9Frr5"
+		},
+		{
+			"key": "field_footer_location_ubud_url",
+			"label": "Ubud Google Maps URL",
+			"name": "footer_location_ubud_url",
+			"type": "url",
+			"instructions": "Google Maps link for Ubud studio.",
+			"required": 0,
+			"default_value": "https://maps.app.goo.gl/pZsrkqVFd1jwQYXz7"
+		},
+		{
+			"key": "field_footer_location_lombok_url",
+			"label": "Lombok Google Maps URL",
+			"name": "footer_location_lombok_url",
+			"type": "url",
+			"instructions": "Google Maps link for Lombok studio.",
+			"required": 0,
+			"default_value": "https://maps.app.goo.gl/vdWam5Z2fNRwpXjQ9"
+		},
+		{
+			"key": "field_footer_tab_bottom",
+			"label": "Bottom Bar",
+			"name": "",
+			"type": "tab",
+			"placement": "top",
+			"endpoint": 0
+		},
+		{
+			"key": "field_footer_copyright_text",
+			"label": "Copyright Text",
+			"name": "footer_copyright_text",
+			"type": "textarea",
+			"instructions": "Shown on the left of the footer bottom bar. HTML allowed (e.g. &copy; and <a href=\"...\">Link</a>).",
+			"required": 0,
+			"default_value": "\u00a9 2026 Quiet Ink Studio. All rights reserved. Designed by <a href=\"https://www.digitalmovement.com.au/\" target=\"_blank\" rel=\"noopener\">Digital Movement<\/a>",
+			"rows": 2,
+			"new_lines": ""
+		},
+		{
+			"key": "field_footer_tagline",
+			"label": "Footer Tagline",
+			"name": "footer_tagline",
+			"type": "text",
+			"instructions": "Shown on the right of the footer bottom bar.",
+			"required": 0,
+			"default_value": "Bali's #1 Rated Tattoo Studio"
+		}
+	],
+	"location": [
+		[
+			{
+				"param": "options_page",
+				"operator": "==",
+				"value": "quietink-theme-settings"
+			}
+		]
+	],
+	"menu_order": 0,
+	"position": "normal",
+	"style": "default",
+	"label_placement": "top",
+	"instruction_placement": "label",
+	"hide_on_screen": "",
+	"active": true,
+	"modified": 1794204300
+}

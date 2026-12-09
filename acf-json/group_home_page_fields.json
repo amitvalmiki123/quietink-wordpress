@@ -1,0 +1,835 @@
+{
+    "key": "group_home_page_fields",
+    "title": "Home Page Fields",
+    "fields": [
+        {
+            "key": "field_hp_tab_hero",
+            "label": "Hero Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hp_hero_bg_image",
+            "label": "Hero Background Image",
+            "name": "hero_bg_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_hp_hero_left_vertical_text",
+            "label": "Hero Left Vertical Text",
+            "name": "hero_left_vertical_text",
+            "type": "text",
+            "default_value": "Bali born - Trusted by thousands"
+        },
+        {
+            "key": "field_hp_hero_right_vertical_text",
+            "label": "Hero Right Vertical Text",
+            "name": "hero_right_vertical_text",
+            "type": "text",
+            "default_value": "Fine Line — Blackwork — Custom"
+        },
+        {
+            "key": "field_hp_hero_badge_star",
+            "label": "Hero Badge Star/Icon",
+            "name": "hero_badge_star",
+            "type": "text",
+            "default_value": "★"
+        },
+        {
+            "key": "field_hp_hero_badge_label",
+            "label": "Hero Badge Label",
+            "name": "hero_badge_label",
+            "type": "textarea",
+            "default_value": "Bali's #1\nStudio",
+            "rows": 2
+        },
+        {
+            "key": "field_hp_hero_eyebrow",
+            "label": "Hero Eyebrow Text",
+            "name": "hero_eyebrow",
+            "type": "text",
+            "default_value": "Canggu · Uluwatu · Ubud · Seminyak · Walk-ins Welcome"
+        },
+        {
+            "key": "field_hp_hero_title_solid",
+            "label": "Hero Title Solid Part",
+            "name": "hero_title_solid",
+            "type": "text",
+            "default_value": "We Ink"
+        },
+        {
+            "key": "field_hp_hero_title_outline",
+            "label": "Hero Title Outline Part",
+            "name": "hero_title_outline",
+            "type": "text",
+            "default_value": "Whatever"
+        },
+        {
+            "key": "field_hp_hero_title_small",
+            "label": "Hero Title Small Part",
+            "name": "hero_title_small",
+            "type": "text",
+            "default_value": "You Think"
+        },
+        {
+            "key": "field_hp_hero_subtext",
+            "label": "Hero Subtext",
+            "name": "hero_subtext",
+            "type": "textarea",
+            "default_value": "Premium custom tattoos by world-class artists across multiple studios in Bali. Thousands of 5-star reviews from clients worldwide.",
+            "rows": 3
+        },
+        {
+            "key": "field_hp_hero_cta_label",
+            "label": "Hero CTA Button Label",
+            "name": "hero_cta_label",
+            "type": "text",
+            "default_value": "TALK TO OUR TEAM →"
+        },
+        {
+            "key": "field_hp_hero_cta_link",
+            "label": "Hero CTA Button Link",
+            "name": "hero_cta_link",
+            "type": "text",
+            "default_value": "#gallery-section"
+        },
+		{
+            "key": "field_hp_hero_cta_label_two",
+            "label": "Hero CTA Button Label Two",
+            "name": "hero_cta_label_two",
+            "type": "text",
+            "default_value": "Talk To Us on Whatsapp →"
+        },
+        {
+            "key": "field_hp_hero_cta_link_two",
+            "label": "Hero CTA Button Link Two",
+            "name": "hero_cta_link_two",
+            "type": "text",
+            "default_value": "https://wa.me/message/IN66UKRMLTTMO1"
+        },
+        {
+            "key": "field_hp_hero_stats",
+            "label": "Hero Stats",
+            "name": "hero_stats",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Stat",
+            "sub_fields": [
+                {
+                    "key": "field_hp_hero_stat_num",
+                    "label": "Number",
+                    "name": "number",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hp_hero_stat_label",
+                    "label": "Label",
+                    "name": "label",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_hp_tab_trust",
+            "label": "Trust Bar",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hp_trust_items",
+            "label": "Trust Bar Items",
+            "name": "trust_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Trust Item",
+            "sub_fields": [
+                {
+                    "key": "field_hp_trust_text",
+                    "label": "Text",
+                    "name": "text",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hp_trust_icon",
+                    "label": "SVG Icon Code",
+                    "name": "svg_icon",
+                    "type": "textarea",
+                    "rows": 3
+                }
+            ]
+        },
+        {
+            "key": "field_hp_tab_about",
+            "label": "About Us",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hp_about_image",
+            "label": "About Side Image",
+            "name": "about_image",
+            "type": "image",
+            "return_format": "array"
+        },
+        {
+            "key": "field_hp_about_eyebrow",
+            "label": "About Eyebrow",
+            "name": "about_eyebrow",
+            "type": "text",
+            "default_value": "ABOUT US"
+        },
+        {
+            "key": "field_hp_about_title",
+            "label": "About Title",
+            "name": "about_title",
+            "type": "textarea",
+            "default_value": "Bali's Most Popular\nTattoo Studio",
+            "rows": 2
+        },
+        {
+            "key": "field_hp_about_text_1",
+            "label": "About Paragraph 1",
+            "name": "about_text_1",
+            "type": "textarea",
+            "default_value": "Quiet Ink Studio has earned its reputation as Bali's premier tattoo destination, trusted by thousands of clients from around the world. Our team of highly skilled artists specialises in a wide range of styles — from intricate fine line and geometric designs to bold blackwork and stunning realism.",
+            "rows": 4
+        },
+        {
+            "key": "field_hp_about_text_2",
+            "label": "About Paragraph 2",
+            "name": "about_text_2",
+            "type": "textarea",
+            "default_value": "With multiple studio locations across Bali / Indonesia, state-of-the-art equipment, and an unwavering commitment to the highest hygiene standards, we provide a safe, comfortable, and unforgettable tattoo experience every time.",
+            "rows": 4
+        },
+        {
+            "key": "field_hp_about_badges",
+            "label": "About Badges",
+            "name": "about_badges",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Badge",
+            "sub_fields": [
+                {
+                    "key": "field_hp_about_badge_text",
+                    "label": "Text",
+                    "name": "text",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hp_about_badge_icon",
+                    "label": "SVG Icon Code",
+                    "name": "svg_icon",
+                    "type": "textarea",
+                    "rows": 3
+                }
+            ]
+        },
+        {
+            "key": "field_hp_about_cta_label",
+            "label": "About CTA Label",
+            "name": "about_cta_label",
+            "type": "text",
+            "default_value": "Talk to Our Team →"
+        },
+        {
+            "key": "field_hp_about_cta_link",
+            "label": "About CTA Link",
+            "name": "about_cta_link",
+            "type": "text",
+            "default_value": "#contact"
+        },
+        {
+            "key": "field_hp_about_cta_label_two",
+            "label": "About CTA Label Two",
+            "name": "about_cta_label_two",
+            "type": "text",
+            "default_value": "Talk To Us on Whatsapp →"
+        },
+        {
+            "key": "field_hp_about_cta_link_two",
+            "label": "About CTA Link Two",
+            "name": "about_cta_link_two",
+            "type": "text",
+            "default_value": "https://wa.me/message/IN66UKRMLTTMO1"
+        },
+        {
+            "key": "field_hp_tab_process",
+            "label": "Process",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hp_process_eyebrow",
+            "label": "Process Eyebrow",
+            "name": "process_eyebrow",
+            "type": "text",
+            "default_value": "FROM IDEA"
+        },
+        {
+            "key": "field_hp_process_title",
+            "label": "Process Title",
+            "name": "process_title",
+            "type": "text",
+            "default_value": "To Ink in 4 Steps"
+        },
+        {
+            "key": "field_hp_process_sub",
+            "label": "Process Subtitle",
+            "name": "process_sub",
+            "type": "text",
+            "default_value": "Getting a tattoo shouldn't be complicated."
+        },
+        {
+            "key": "field_hp_process_steps",
+            "label": "Process Steps",
+            "name": "process_steps",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Step",
+            "sub_fields": [
+                {
+                    "key": "field_hp_process_step_num",
+                    "label": "Step Number",
+                    "name": "step_number",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hp_process_step_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hp_process_step_desc",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "rows": 2
+                },
+                {
+                    "key": "field_hp_process_step_icon",
+                    "label": "SVG Icon Code",
+                    "name": "svg_icon",
+                    "type": "textarea",
+                    "rows": 3
+                }
+            ]
+        },
+        {
+            "key": "field_hp_tab_services",
+            "label": "Services",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hp_services_eyebrow",
+            "label": "Services Eyebrow",
+            "name": "services_eyebrow",
+            "type": "text",
+            "default_value": "OUR SERVICES"
+        },
+        {
+            "key": "field_hp_services_title",
+            "label": "Services Title",
+            "name": "services_title",
+            "type": "text",
+            "default_value": "Tattoo Styles We Specialise In"
+        },
+        {
+            "key": "field_hp_services_sub",
+            "label": "Services Subtitle",
+            "name": "services_sub",
+            "type": "textarea",
+            "default_value": "From subtle fine line pieces to full body coverage, our artists bring your vision to life with precision and artistry.",
+            "rows": 3
+        },
+        {
+            "key": "field_hp_services_selection",
+            "label": "Select Services to Display",
+            "name": "services_selection",
+            "type": "repeater",
+            "instructions": "Services are managed in Theme Global Settings. Select which global services to display on the home page.",
+            "layout": "table",
+            "button_label": "Add Service Selection",
+            "max": "",
+            "min": "",
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_hp_service_selection_index",
+                    "label": "Service",
+                    "name": "service_index",
+                    "type": "number",
+                    "instructions": "Enter the service number/order from Global Services (1, 2, 3, etc.)",
+                    "required": 1,
+                    "min": 1
+                }
+            ]
+        },
+        {
+            "key": "field_hp_services_cta_label",
+            "label": "Services CTA Label",
+            "name": "services_cta_label",
+            "type": "text",
+            "default_value": "Book Your Session →"
+        },
+        {
+            "key": "field_hp_services_cta_link",
+            "label": "Services CTA Link",
+            "name": "services_cta_link",
+            "type": "text",
+            "default_value": "#contact"
+        },
+        {
+            "key": "field_hp_services_cta_label_two",
+            "label": "Services CTA Label Two",
+            "name": "services_cta_label_two",
+            "type": "text",
+            "default_value": "Talk To Us on Whatsapp →"
+        },
+        {
+            "key": "field_hp_services_cta_link_two",
+            "label": "Services CTA Link Two",
+            "name": "services_cta_link_two",
+            "type": "text",
+            "default_value": "https://wa.me/message/IN66UKRMLTTMO1"
+        },
+        {
+            "key": "field_hp_tab_marquee",
+            "label": "Marquee",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hp_marquee_text",
+            "label": "Marquee Text",
+            "name": "marquee_text",
+            "type": "text",
+            "default_value": "Masterpieces in the Making"
+        },
+        {
+            "key": "field_hp_tab_artistry",
+            "label": "Artistry Process",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hp_artistry_image",
+            "label": "Artistry Side Image",
+            "name": "artistry_image",
+            "type": "image",
+            "return_format": "array"
+        },
+        {
+            "key": "field_hp_artistry_quote",
+            "label": "Artistry Quote Text",
+            "name": "artistry_quote",
+            "type": "text",
+            "default_value": "Where passion meets precision."
+        },
+        {
+            "key": "field_hp_artistry_eyebrow",
+            "label": "Artistry Eyebrow",
+            "name": "artistry_eyebrow",
+            "type": "text",
+            "default_value": "OUR PROCESS"
+        },
+        {
+            "key": "field_hp_artistry_title",
+            "label": "Artistry Title",
+            "name": "artistry_title",
+            "type": "textarea",
+            "default_value": "Artistry\nBeyond Ink",
+            "rows": 2
+        },
+        {
+            "key": "field_hp_artistry_text_1",
+            "label": "Artistry Paragraph 1",
+            "name": "artistry_text_1",
+            "type": "textarea",
+            "default_value": "At Quiet Ink Studio, a tattoo is more than just a design; it's a collaborative journey. We believe in creating bespoke artwork that perfectly captures your vision and translates beautifully onto skin.",
+            "rows": 4
+        },
+        {
+            "key": "field_hp_artistry_text_2",
+            "label": "Artistry Paragraph 2",
+            "name": "artistry_text_2",
+            "type": "textarea",
+            "default_value": "Our process starts with an in-depth consultation. We listen to your ideas, study your references, and then our artists take the lead, sketching and refining until the design is flawless. Every line, every shade, is meticulously planned.",
+            "rows": 4
+        },
+        {
+            "key": "field_hp_artistry_cta_label",
+            "label": "Artistry CTA Button Label",
+            "name": "artistry_cta_label",
+            "type": "text",
+            "default_value": "Start Your Journey →"
+        },
+        {
+            "key": "field_hp_artistry_cta_link",
+            "label": "Artistry CTA Button Link",
+            "name": "artistry_cta_link",
+            "type": "text",
+            "default_value": "#contact"
+        },
+        {
+            "key": "field_hp_artistry_portfolio_label",
+            "label": "Artistry Portfolio Link Label",
+            "name": "artistry_portfolio_label",
+            "type": "text",
+            "default_value": "Explore Our Portfolio"
+        },
+        {
+            "key": "field_hp_artistry_portfolio_link",
+            "label": "Artistry Portfolio Link Url",
+            "name": "artistry_portfolio_link",
+            "type": "text",
+            "default_value": "#portfolio"
+        },
+        {
+            "key": "field_hp_tab_portfolio",
+            "label": "Portfolio",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hp_portfolio_eyebrow",
+            "label": "Portfolio Eyebrow",
+            "name": "portfolio_eyebrow",
+            "type": "text",
+            "default_value": "OUR PORTFOLIO"
+        },
+        {
+            "key": "field_hp_portfolio_title",
+            "label": "Portfolio Title",
+            "name": "portfolio_title",
+            "type": "text",
+            "default_value": "Recent Work"
+        },
+        {
+            "key": "field_hp_portfolio_sub",
+            "label": "Portfolio Subtitle",
+            "name": "portfolio_sub",
+            "type": "text",
+            "default_value": "Browse our latest creations. Every tattoo tells a unique story."
+        },
+        {
+            "key": "field_hp_portfolio_items",
+            "label": "Select Gallery Items to Display",
+            "name": "portfolio_items",
+            "type": "repeater",
+            "instructions": "Gallery items are managed in Theme Global Settings. Select which global gallery items to display on the home page.",
+            "layout": "table",
+            "button_label": "Add Gallery Item Selection",
+            "max": "",
+            "min": "",
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_hp_gallery_item_index",
+                    "label": "Gallery Item",
+                    "name": "gallery_index",
+                    "type": "number",
+                    "instructions": "Enter the gallery item number/order from Global Gallery (1, 2, 3, etc.)",
+                    "required": 1,
+                    "min": 1
+                }
+            ]
+        },
+        {
+            "key": "field_hp_portfolio_cta_label",
+            "label": "Portfolio CTA Label",
+            "name": "portfolio_cta_label",
+            "type": "text",
+            "default_value": "View Full Gallery →"
+        },
+        {
+            "key": "field_hp_portfolio_cta_link",
+            "label": "Portfolio CTA Link",
+            "name": "portfolio_cta_link",
+            "type": "text",
+            "default_value": "#contact"
+        },
+        {
+            "key": "field_hp_tab_hygiene",
+            "label": "Hygiene",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hp_hygiene_eyebrow",
+            "label": "Hygiene Eyebrow",
+            "name": "hygiene_eyebrow",
+            "type": "text",
+            "default_value": "HEALTH & SAFETY"
+        },
+        {
+            "key": "field_hp_hygiene_title",
+            "label": "Hygiene Title",
+            "name": "hygiene_title",
+            "type": "textarea",
+            "default_value": "Your Safety Is\nOur Priority",
+            "rows": 2
+        },
+        {
+            "key": "field_hp_hygiene_desc",
+            "label": "Hygiene Description",
+            "name": "hygiene_description",
+            "type": "textarea",
+            "default_value": "At Quiet Ink Studio, we follow the strictest international hygiene protocols to ensure every client receives a safe tattoo experience.",
+            "rows": 3
+        },
+        {
+            "key": "field_hp_hygiene_points",
+            "label": "Hygiene Points",
+            "name": "hygiene_points",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Point",
+            "sub_fields": [
+                {
+                    "key": "field_hp_hygiene_point_text",
+                    "label": "Point Text",
+                    "name": "text",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hp_hygiene_point_icon",
+                    "label": "SVG Icon Code",
+                    "name": "svg_icon",
+                    "type": "textarea",
+                    "rows": 3
+                }
+            ]
+        },
+        {
+            "key": "field_hp_hygiene_image",
+            "label": "Hygiene Side Image",
+            "name": "hygiene_image",
+            "type": "image",
+            "return_format": "array"
+        },
+        {
+            "key": "field_hp_hygiene_badge_text",
+            "label": "Hygiene Badge Text",
+            "name": "hygiene_badge_text",
+            "type": "textarea",
+            "default_value": "Internationally\nCertified",
+            "rows": 2
+        },
+        {
+            "key": "field_hp_hygiene_cta_label",
+            "label": "Hygiene CTA Label",
+            "name": "hygiene_cta_label",
+            "type": "text",
+            "default_value": "Learn More →"
+        },
+        {
+            "key": "field_hp_hygiene_cta_link",
+            "label": "Hygiene CTA Link",
+            "name": "hygiene_cta_link",
+            "type": "text",
+            "default_value": "#faq"
+        },
+        {
+            "key": "field_hp_hygiene_cta_label_two",
+            "label": "Hygiene CTA Label Two",
+            "name": "hygiene_cta_label_two",
+            "type": "text",
+            "default_value": "Talk To Us on Whatsapp →"
+        },
+        {
+            "key": "field_hp_hygiene_cta_link_two",
+            "label": "Hygiene CTA Link Two",
+            "name": "hygiene_cta_link_two",
+            "type": "text",
+            "default_value": "https://wa.me/message/IN66UKRMLTTMO1"
+        },
+        {
+            "key": "field_hp_tab_faq",
+            "label": "FAQ",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hp_faq_eyebrow",
+            "label": "FAQ Eyebrow",
+            "name": "faq_eyebrow",
+            "type": "text",
+            "default_value": "FAQ"
+        },
+        {
+            "key": "field_hp_faq_title",
+            "label": "FAQ Title",
+            "name": "faq_title",
+            "type": "text",
+            "default_value": "Frequently Asked Questions"
+        },
+        {
+            "key": "field_hp_faq_sub",
+            "label": "FAQ Subtitle",
+            "name": "faq_sub",
+            "type": "textarea",
+            "default_value": "Everything you need to know before your tattoo session at Quiet Ink Studio.",
+            "rows": 2
+        },
+        {
+            "key": "field_hp_faq_items",
+            "label": "FAQ List",
+            "name": "faq_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add FAQ Item",
+            "sub_fields": [
+                {
+                    "key": "field_hp_faq_q",
+                    "label": "Question",
+                    "name": "question",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hp_faq_a",
+                    "label": "Answer",
+                    "name": "answer",
+                    "type": "textarea",
+                    "rows": 3
+                }
+            ]
+        },
+        {
+            "key": "field_hp_faq_cta_label",
+            "label": "FAQ CTA Label",
+            "name": "faq_cta_label",
+            "type": "text",
+            "default_value": "Book Your Session →"
+        },
+        {
+            "key": "field_hp_faq_cta_link",
+            "label": "FAQ CTA Link",
+            "name": "faq_cta_link",
+            "type": "text",
+            "default_value": "#contact"
+        },
+        {
+            "key": "field_hp_faq_cta_label_two",
+            "label": "FAQ CTA Label Two",
+            "name": "faq_cta_label_two",
+            "type": "text",
+            "default_value": "Book Your Session →"
+        },
+        {
+            "key": "field_hp_faq_cta_link_two",
+            "label": "FAQ CTA Link_two",
+            "name": "faq_cta_link Two",
+            "type": "text",
+            "default_value": "#contact"
+        },
+        {
+            "key": "field_hp_tab_cta",
+            "label": "CTA Banner",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hp_cta_star",
+            "label": "CTA Star Icon",
+            "name": "cta_star",
+            "type": "text",
+            "default_value": "✦"
+        },
+        {
+            "key": "field_hp_cta_heading",
+            "label": "CTA Heading",
+            "name": "cta_heading",
+            "type": "textarea",
+            "default_value": "Ready to get started on\nyour next tattoo?",
+            "rows": 2
+        },
+        {
+            "key": "field_hp_cta_sub",
+            "label": "CTA Subtitle",
+            "name": "cta_sub",
+            "type": "text",
+            "default_value": "Featuring the best Indonesian male & female artists."
+        },
+        {
+            "key": "field_hp_cta_button_label",
+            "label": "CTA Button Label",
+            "name": "cta_button_label",
+            "type": "text",
+            "default_value": "Talk to Our Team"
+        },
+        {
+            "key": "field_hp_cta_button_link",
+            "label": "CTA Button Link",
+            "name": "cta_button_link",
+            "type": "text",
+            "default_value": "https://instagram.com/quietinkstudio"
+        },
+        {
+            "key": "field_hp_cta_button_label_two",
+            "label": "CTA Button Label Two",
+            "name": "cta_button_label_two",
+            "type": "text",
+            "default_value": "Talk To Us on Whatsapp  →"
+        },
+        {
+            "key": "field_hp_cta_button_link_two",
+            "label": "CTA Button Link Two",
+            "name": "cta_button_link_two",
+            "type": "text",
+            "default_value": "https://wa.me/message/IN66UKRMLTTMO1"
+        },
+        {
+            "key": "field_hp_cta_tagline",
+            "label": "CTA Bottom Tagline",
+            "name": "cta_tagline",
+            "type": "text",
+            "default_value": "LET'S MAKE IT HAPPEN!"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/template-home.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1780910000
+}

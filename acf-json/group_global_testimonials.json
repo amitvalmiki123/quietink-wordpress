@@ -1,0 +1,96 @@
+{
+    "key": "group_global_testimonials",
+    "title": "Global Reviews",
+    "fields": [
+        {
+            "key": "field_gt_tab_testimonials",
+            "label": "Reviews",
+            "name": "",
+            "type": "tab",
+            "placement": "left",
+            "endpoint": 0
+        },
+        {
+            "key": "field_gt_eyebrow",
+            "label": "Section Eyebrow",
+            "name": "testimonial_eyebrow",
+            "type": "text",
+            "default_value": "Client Testimonials"
+        },
+        {
+            "key": "field_gt_title",
+            "label": "Section Title",
+            "name": "testimonial_title",
+            "type": "text",
+            "default_value": "What Our Clients Say"
+        },
+        {
+            "key": "field_gt_subtext",
+            "label": "Section Subtext",
+            "name": "testimonial_subtext",
+            "type": "textarea",
+            "default_value": "Join thousands of satisfied clients who trust Quiet Ink Studio across all of our Indonesian locations.",
+            "rows": 3,
+            "new_lines": ""
+        },
+        {
+            "key": "field_gt_locations",
+            "label": "Review Locations (Tabs)",
+            "name": "testimonial_locations",
+            "type": "repeater",
+            "instructions": "Add each studio location as a tab. Paste the Google/Trustindex shortcode for that location.",
+            "collapsed": "field_gt_loc_name",
+            "min": 0,
+            "max": 0,
+            "layout": "block",
+            "button_label": "Add Location Tab",
+            "sub_fields": [
+                {
+                    "key": "field_gt_loc_name",
+                    "label": "Location Name",
+                    "name": "location_name",
+                    "type": "text",
+                    "instructions": "e.g. Canggu",
+                    "required": 1,
+                    "wrapper": { "width": "50%" }
+                },
+                {
+                    "key": "field_gt_loc_slug",
+                    "label": "Location Slug",
+                    "name": "location_slug",
+                    "type": "text",
+                    "instructions": "e.g. canggu (lowercase, no spaces)",
+                    "required": 1,
+                    "wrapper": { "width": "50%" }
+                },
+                {
+                    "key": "field_gt_loc_shortcode",
+                    "label": "Google Reviews Shortcode",
+                    "name": "location_shortcode",
+                    "type": "text",
+                    "instructions": "e.g. [trustindex data-widget-id=d22aa8a40d42005d88269dc35ef]",
+                    "required": 0,
+                    "wrapper": { "width": "100%" }
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "global-testimonials"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Global Reviews with location tabs and CTA section.",
+    "modified": 1780920000
+}

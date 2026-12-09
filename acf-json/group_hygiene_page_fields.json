@@ -1,0 +1,156 @@
+{
+    "key": "group_hygiene_page_fields",
+    "title": "Hygiene Page Fields",
+    "fields": [
+        {
+            "key": "field_hygiene_tab_hero",
+            "label": "Inner Hero",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hygiene_banner_image",
+            "label": "Hero Banner Image",
+            "name": "hygiene_banner_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_hygiene_hero_heading",
+            "label": "Hero Heading",
+            "name": "hygiene_hero_heading",
+            "type": "text",
+            "default_value": "Hygiene <span>&amp; Safety</span>"
+        },
+        {
+            "key": "field_hygiene_breadcrumb_label",
+            "label": "Breadcrumb Label",
+            "name": "hygiene_breadcrumb_label",
+            "type": "text",
+            "default_value": "Hygiene Protocols"
+        },
+        {
+            "key": "field_hygiene_banner_cta_link_1",
+            "label": "Banner CTA Link 1",
+            "name": "banner_cta_link_1",
+            "type": "text",
+            "default_value": "https://www.instagram.com/quietinkstudio/"
+        },
+        {
+            "key": "field_hygiene_banner_cta_label_1",
+            "label": "Banner CTA Label 1",
+            "name": "banner_cta_label_1",
+            "type": "text",
+            "default_value": "Talk To Us on Instagram →"
+        },
+        {
+            "key": "field_hygiene_banner_cta_link_2",
+            "label": "Banner CTA Link 2",
+            "name": "banner_cta_link_2",
+            "type": "text",
+            "default_value": "https://wa.me/message/IN66UKRMLTTMO1"
+        },
+        {
+            "key": "field_hygiene_banner_cta_label_2",
+            "label": "Banner CTA Label 2",
+            "name": "banner_cta_label_2",
+            "type": "text",
+            "default_value": "Talk To Us on Whatsapp →"
+        },
+        {
+            "key": "field_hygiene_tab_intro",
+            "label": "Medical Intro",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hygiene_intro_image",
+            "label": "Intro Section Side Image",
+            "name": "hygiene_intro_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_hygiene_intro_label",
+            "label": "Intro Eyebrow Label",
+            "name": "hygiene_intro_label",
+            "type": "text",
+            "default_value": "Medical-Grade Standards"
+        },
+        {
+            "key": "field_hygiene_intro_title",
+            "label": "Intro Title",
+            "name": "hygiene_intro_title",
+            "type": "text",
+            "default_value": "Your Health is Our Sacred Duty"
+        },
+        {
+            "key": "field_hygiene_intro_content",
+            "label": "Intro Content (WYSIWYG Editor)",
+            "name": "hygiene_intro_content",
+            "type": "textarea",
+            "default_value": "<p>At Quiet Ink Studio, our obsession with hygiene goes far beyond basic cleaning. We understand that a tattoo is an invasive medical procedure, which is why we enforce the absolute strictest international health and safety protocols across all our Bali locations. We utilize clinical hospital-grade sterilization systems that match the safety standards of dental and surgical clinics globally.</p>\n<p>Our workstations are completely stripped, disinfected with hospital-level chemical solutions, and covered with medical-grade single-use plastic barriers between every single client. Every needle we use is a premium, single-use surgical steel cartridge that remains hermetically sealed until opened directly in front of your eyes. With thousands of five-star reviews, our stellar record of clinical safety has made us the trusted home of travelers and collectors worldwide.</p>",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0
+        },
+        {
+            "key": "field_hygiene_tab_reviews",
+            "label": "Reviews",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hygiene_reviews_heading",
+            "label": "Reviews Section Heading",
+            "name": "reviews_heading",
+            "type": "text",
+            "default_value": "What Our Clients Say"
+        },
+        {
+            "key": "field_hygiene_reviews_shortcodes",
+            "label": "Review Widgets (Shortcodes)",
+            "name": "reviews_shortcodes",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Review Widget",
+            "sub_fields": [
+                {
+                    "key": "field_hygiene_review_shortcode",
+                    "label": "Shortcode",
+                    "name": "review_shortcode",
+                    "type": "text",
+                    "instructions": "e.g. [trustindex data-widget-id=d22aa8a40d42005d88269dc35ef]"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/template-hygiene.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1780910000
+}

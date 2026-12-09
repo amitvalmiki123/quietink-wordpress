@@ -1,0 +1,443 @@
+{
+    "key": "group_hero_section",
+    "title": "Hero Section (Banner Text)",
+    "fields": [
+        {
+            "key": "field_hero_eyebrow_text",
+            "label": "Eyebrow Text",
+            "name": "hero_eyebrow_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Locations line, e.g. Canggu · Uluwatu · Ubud · Seminyak · Lombok · Walk-ins Welcome",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_side_left_text",
+            "label": "Left Side Vertical Text",
+            "name": "hero_side_left_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Bali born - Trusted by thousands",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_side_right_text",
+            "label": "Right Side Vertical Text",
+            "name": "hero_side_right_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Fine Line — Blackwork — Custom",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_corner_label",
+            "label": "Corner Badge Label",
+            "name": "hero_corner_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Bali's #1 Studio (use <br> for line break)",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_heading_solid",
+            "label": "Heading Part 1 (Solid)",
+            "name": "hero_heading_solid",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Experience Art",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_heading_outline",
+            "label": "Heading Part 2 (Outline)",
+            "name": "hero_heading_outline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Without Limits",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_heading_small",
+            "label": "Heading Part 3 (Small)",
+            "name": "hero_heading_small",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. With Ankle Tattoos",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_sub_text",
+            "label": "Sub Text (Paragraph)",
+            "name": "hero_sub_text",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Main descriptive paragraph below the heading",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 4,
+            "new_lines": "",
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_hero_btn1_text",
+            "label": "Button 1 Text",
+            "name": "hero_btn1_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Talk To Us on Instagram",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_btn1_link",
+            "label": "Button 1 Link",
+            "name": "hero_btn1_link",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "e.g. https:\/\/www.instagram.com\/quietinkstudio\/",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_hero_btn2_text",
+            "label": "Button 2 Text",
+            "name": "hero_btn2_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Talk To Us on Whatsapp",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_btn2_link",
+            "label": "Button 2 Link",
+            "name": "hero_btn2_link",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "e.g. https:\/\/wa.me\/message\/IN66UKRMLTTMO1",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_hero_stats_tab",
+            "label": "Stats Bar",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_hero_stat_1_num",
+            "label": "Stat 1 Number",
+            "name": "hero_stat_1_num",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. 7000+",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_stat_1_label",
+            "label": "Stat 1 Label",
+            "name": "hero_stat_1_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. 5-Star Reviews",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_stat_2_num",
+            "label": "Stat 2 Number",
+            "name": "hero_stat_2_num",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. 35+",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_stat_2_label",
+            "label": "Stat 2 Label",
+            "name": "hero_stat_2_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Expert Artists",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_stat_3_num",
+            "label": "Stat 3 Number",
+            "name": "hero_stat_3_num",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. 5",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_stat_3_label",
+            "label": "Stat 3 Label",
+            "name": "hero_stat_3_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Studio Locations",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_stat_4_num",
+            "label": "Stat 4 Number",
+            "name": "hero_stat_4_num",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. 10am-10pm",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_stat_4_label",
+            "label": "Stat 4 Label",
+            "name": "hero_stat_4_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Opens Daily",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_type",
+                "operator": "==",
+                "value": "front_page"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "page"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Hero\/banner text fields. Featured Image field is banner image (built-in), not part of this group.",
+    "show_in_rest": 0,
+    "modified": 1789103762
+}

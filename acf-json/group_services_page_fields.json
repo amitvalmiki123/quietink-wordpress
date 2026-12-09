@@ -1,0 +1,223 @@
+{
+    "key": "group_services_page_fields",
+    "title": "Services Page Fields",
+    "fields": [
+        {
+            "key": "field_services_tab_hero",
+            "label": "Inner Hero",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_services_banner_image",
+            "label": "Hero Banner Image",
+            "name": "services_banner_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_services_hero_heading",
+            "label": "Hero Heading",
+            "name": "services_hero_heading",
+            "type": "text",
+            "default_value": "Our <span>Services</span>"
+        },
+        {
+            "key": "field_services_breadcrumb_label",
+            "label": "Breadcrumb Label",
+            "name": "services_breadcrumb_label",
+            "type": "text",
+            "default_value": "Services & Specialties"
+        },
+        {
+            "key": "field_services_banner_cta_link_1",
+            "label": "Banner CTA Link 1",
+            "name": "banner_cta_link_1",
+            "type": "text",
+            "default_value": "https://www.instagram.com/quietinkstudio/"
+        },
+        {
+            "key": "field_services_banner_cta_label_1",
+            "label": "Banner CTA Label 1",
+            "name": "banner_cta_label_1",
+            "type": "text",
+            "default_value": "Talk To Us on Instagram →"
+        },
+        {
+            "key": "field_services_banner_cta_link_2",
+            "label": "Banner CTA Link 2",
+            "name": "banner_cta_link_2",
+            "type": "text",
+            "default_value": "https://wa.me/message/IN66UKRMLTTMO1"
+        },
+        {
+            "key": "field_services_banner_cta_label_2",
+            "label": "Banner CTA Label 2",
+            "name": "banner_cta_label_2",
+            "type": "text",
+            "default_value": "Talk To Us on Whatsapp →"
+        },
+        {
+            "key": "field_services_tab_grid",
+            "label": "Specialties Grid",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_services_grid_label",
+            "label": "Grid Eyebrow Label",
+            "name": "services_grid_label",
+            "type": "text",
+            "default_value": "Expertise"
+        },
+        {
+            "key": "field_services_grid_title",
+            "label": "Grid Title",
+            "name": "services_grid_title",
+            "type": "text",
+            "default_value": "Specialty Styles We Offer"
+        },
+        {
+            "key": "field_services_grid_subtitle",
+            "label": "Grid Subtitle",
+            "name": "services_grid_subtitle",
+            "type": "textarea",
+            "default_value": "We don't believe in generic flash sheets. Our specialists work hand-in-hand with you to construct a custom design that fits your exact vision, budget, and anatomy.",
+            "rows": 2
+        },
+        {
+            "key": "field_services_tab_process",
+            "label": "Process Sections",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_services_process_sections",
+            "label": "Process Sections (Alternating Left/Right)",
+            "name": "process_sections",
+            "type": "repeater",
+            "instructions": "Add multiple sections. They will automatically alternate: 1st = image left / content right, 2nd = content left / image right, and so on.",
+            "required": 0,
+            "layout": "block",
+            "button_label": "Add Section",
+            "sub_fields": [
+                {
+                    "key": "field_services_ps_eyebrow",
+                    "label": "Eyebrow Label",
+                    "name": "ps_eyebrow",
+                    "type": "text",
+                    "required": 0,
+                    "default_value": "Our Process"
+                },
+                {
+                    "key": "field_services_ps_title",
+                    "label": "Section Title",
+                    "name": "ps_title",
+                    "type": "text",
+                    "required": 1
+                },
+                {
+                    "key": "field_services_ps_content",
+                    "label": "Section Content",
+                    "name": "ps_content",
+                    "type": "wysiwyg",
+                    "required": 1,
+                    "tabs": "all",
+                    "toolbar": "full",
+                    "media_upload": 0,
+                    "delay": 0
+                },
+                {
+                    "key": "field_services_ps_cta_label",
+                    "label": "Button Label",
+                    "name": "ps_cta_label",
+                    "type": "text",
+                    "required": 0,
+                    "default_value": "Book Your Session →"
+                },
+                {
+                    "key": "field_services_ps_cta_link",
+                    "label": "Button Link",
+                    "name": "ps_cta_link",
+                    "type": "text",
+                    "required": 0,
+                    "default_value": "/contact"
+                },
+                {
+                    "key": "field_services_ps_image",
+                    "label": "Section Image",
+                    "name": "ps_image",
+                    "type": "image",
+                    "required": 1,
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all"
+                }
+            ]
+        },
+        {
+            "key": "field_services_tab_group",
+            "label": "Group Bookings",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_services_group_label",
+            "label": "Group Eyebrow Label",
+            "name": "group_label",
+            "type": "text",
+            "default_value": "Group Functions"
+        },
+        {
+            "key": "field_services_group_title",
+            "label": "Group Title",
+            "name": "group_title",
+            "type": "text",
+            "default_value": "Private Studio Bookings & Takeovers"
+        },
+        {
+            "key": "field_services_group_para1",
+            "label": "Group Paragraph 1",
+            "name": "group_para1",
+            "type": "textarea",
+            "default_value": "Looking to book an exclusive, memorable tattooing experience for a special event, wedding party, corporate getaway, or private group? Quiet Ink Studio offers customizable private studio takeovers and group bookings across all four of our stunning Bali locations. We provide private caterers, curated music, dedicated world-class artists, and a highly secure, private environment for your friends and family.",
+            "rows": 4
+        },
+        {
+            "key": "field_services_group_para2",
+            "label": "Group Paragraph 2",
+            "name": "group_para2",
+            "type": "textarea",
+            "default_value": "Whether it's matching fine line pieces for a bridal shower or custom backpieces for a collection trip, our teams work with event planners to deliver flawless hospitality alongside world-class tattooing. Contact our group coordinators to get a personalized package quotation.",
+            "rows": 4
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/template-services.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1780910000
+}

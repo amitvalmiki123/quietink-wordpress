@@ -1,0 +1,93 @@
+[
+  {
+    "key": "group_theme_general_settings",
+    "title": "Theme General Settings",
+    "fields": [
+      {
+        "key": "field_contact_section_title",
+        "label": "Contact Section Title",
+        "name": "contact_section_title",
+        "type": "text",
+        "instructions": "Heading of the contact form section.",
+        "required": 0,
+        "default_value": "Book Your Tattoo Session",
+        "placeholder": "Book Your Tattoo Session"
+      },
+      {
+        "key": "field_contact_section_description",
+        "label": "Contact Section Description",
+        "name": "contact_section_description",
+        "type": "textarea",
+        "instructions": "Description below the heading.",
+        "required": 0,
+        "default_value": "Fill out the form below and we'll get back to you within 24 hours.",
+        "rows": 3
+      },
+      {
+        "key": "field_contact_form_shortcode",
+        "label": "Contact Form Shortcode",
+        "name": "contact_form_shortcode",
+        "type": "text",
+        "instructions": "If provided, this shortcode will be rendered instead of the static form.",
+        "required": 0,
+        "placeholder": "[contact-form-7 id=\"...\"]"
+      },
+      {
+        "key": "field_contact_image",
+        "label": "Contact Image",
+        "name": "contact_image",
+        "type": "image",
+        "instructions": "Image displayed on the left side of the contact form section.",
+        "required": 0,
+        "return_format": "array",
+        "preview_size": "medium",
+        "library": "all"
+      },
+      {
+        "key": "field_contact_button_text",
+        "label": "Contact Button Text",
+        "name": "contact_button_text",
+        "type": "text",
+        "instructions": "Text displayed on the button (only if not using a form shortcode).",
+        "required": 0,
+        "default_value": "Send Enquiry →",
+        "placeholder": "Send Enquiry →"
+      },
+      {
+        "key": "field_contact_button_link",
+        "label": "Contact Button Link",
+        "name": "contact_button_link",
+        "type": "text",
+        "instructions": "Custom link or action for the button (optional).",
+        "required": 0,
+        "placeholder": "#"
+      },
+      {
+        "key": "field_contact_map_embed",
+        "label": "Google Maps Embed URL",
+        "name": "contact_map_embed",
+        "type": "textarea",
+        "instructions": "Paste only the 'src' URL from the Google Maps embed iframe code (not the full iframe tag).",
+        "required": 0,
+        "default_value": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15777.589285951328!2d115.1394498!3d-8.6537089!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd239fd94cf21ef%3A0xd06788f8f621627f!2sQuiet%20Ink%20Tattoo%20Studio!5e0!3m2!1sen!2sph!4v1684118711290!5m2!1sen!2sph",
+        "rows": 4
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "options_page",
+          "operator": "==",
+          "value": "theme-general-settings"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "modified": 1780930000
+  }
+]

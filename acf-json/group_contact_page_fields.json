@@ -1,0 +1,233 @@
+{
+    "key": "group_contact_page_fields",
+    "title": "Contact Page Fields",
+    "fields": [
+        {
+            "key": "field_contact_tab_hero",
+            "label": "Inner Hero",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_contact_banner_image",
+            "label": "Hero Banner Image",
+            "name": "contact_banner_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_contact_hero_heading",
+            "label": "Hero Heading",
+            "name": "contact_hero_heading",
+            "type": "text",
+            "default_value": "Book <span>A Session</span>"
+        },
+        {
+            "key": "field_contact_breadcrumb_label",
+            "label": "Breadcrumb Label",
+            "name": "contact_breadcrumb_label",
+            "type": "text",
+            "default_value": "Contact & Booking"
+        },
+        {
+            "key": "field_contact_banner_cta_link_1",
+            "label": "Banner CTA Link 1",
+            "name": "banner_cta_link_1",
+            "type": "text",
+            "default_value": "https://www.instagram.com/quietinkstudio/"
+        },
+        {
+            "key": "field_contact_banner_cta_label_1",
+            "label": "Banner CTA Label 1",
+            "name": "banner_cta_label_1",
+            "type": "text",
+            "default_value": "Talk To Us on Instagram →"
+        },
+        {
+            "key": "field_contact_banner_cta_link_2",
+            "label": "Banner CTA Link 2",
+            "name": "banner_cta_link_2",
+            "type": "text",
+            "default_value": "https://wa.me/message/IN66UKRMLTTMO1"
+        },
+        {
+            "key": "field_contact_banner_cta_label_2",
+            "label": "Banner CTA Label 2",
+            "name": "banner_cta_label_2",
+            "type": "text",
+            "default_value": "Talk To Us on Whatsapp →"
+        },
+        {
+            "key": "field_contact_hero_cta_label",
+            "label": "Hero CTA Button Label",
+            "name": "contact_hero_cta_label",
+            "type": "text",
+            "default_value": "TALK TO OUR TEAM →"
+        },
+        {
+            "key": "field_contact_hero_cta_link",
+            "label": "Hero CTA Button Link",
+            "name": "contact_hero_cta_link",
+            "type": "url",
+            "default_value": "#booking-section"
+        },
+        {
+            "key": "field_contact_hero_cta_label_two",
+            "label": "Hero CTA Button Label Two",
+            "name": "contact_hero_cta_label_two",
+            "type": "text",
+            "default_value": "TALK TO OUR TEAM →"
+        },
+        {
+            "key": "field_contact_hero_cta_link_two",
+            "label": "Hero CTA Button Link Two",
+            "name": "contact_hero_cta_link_two",
+            "type": "url",
+            "default_value": "#booking-section"
+        },
+        {
+            "key": "field_contact_tab_info",
+            "label": "Contact Info",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_contact_info_label_text",
+            "label": "Section Eyebrow Label",
+            "name": "contact_info_label",
+            "type": "text",
+            "default_value": "Get In Touch"
+        },
+        {
+            "key": "field_contact_info_title",
+            "label": "Section Title",
+            "name": "contact_info_title",
+            "type": "text",
+            "default_value": "Let's Connect"
+        },
+        {
+            "key": "field_contact_info_intro",
+            "label": "Section Intro Text",
+            "name": "contact_info_intro",
+            "type": "textarea",
+            "default_value": "Our booking coordinators are standing by to guide you through your conceptual design process. Whether you have a fully formed backpiece sketch or just a vague fine line concept, we help match you with the absolute perfect artist specialty across our Bali locations.",
+            "rows": 4
+        },
+        {
+            "key": "field_contact_email",
+            "label": "Email Address",
+            "name": "contact_email",
+            "type": "text",
+            "default_value": "info@quietinkstudio.com"
+        },
+        {
+            "key": "field_contact_whatsapp_url",
+            "label": "WhatsApp URL",
+            "name": "contact_whatsapp_url",
+            "type": "text",
+            "default_value": "https://wa.me/6281234567890"
+        },
+        {
+            "key": "field_contact_whatsapp_display",
+            "label": "WhatsApp Display Number",
+            "name": "contact_whatsapp_display",
+            "type": "text",
+            "default_value": "+62 812 3456 7890"
+        },
+        {
+            "key": "field_contact_studio_hours",
+            "label": "Studio Hours Text",
+            "name": "contact_studio_hours",
+            "type": "text",
+            "default_value": "Open Daily: 10:00 AM - 08:00 PM (All Locations)"
+        },
+        {
+            "key": "field_contact_side_image",
+            "label": "Contact Side Image",
+            "name": "contact_side_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all"
+        },
+        {
+            "key": "field_contact_tab_form",
+            "label": "Booking Form",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_contact_form_title",
+            "label": "Form Title",
+            "name": "contact_form_title",
+            "type": "text",
+            "default_value": "Book Your Session"
+        },
+        {
+            "key": "field_contact_form_subtitle",
+            "label": "Form Subtitle",
+            "name": "contact_form_subtitle",
+            "type": "textarea",
+            "default_value": "Describe your tattoo concept below, attach reference files, and we'll reply with a custom quote within 24 hours.",
+            "rows": 2
+        },
+        {
+            "key": "field_contact_form_shortcode",
+            "label": "Contact Form Shortcode (optional - replaces default HTML form)",
+            "name": "contact_form_shortcode",
+            "type": "text",
+            "instructions": "If set, this shortcode will be used instead of the default built-in form. Leave blank to use the default form.",
+            "default_value": ""
+        },
+        {
+            "key": "field_contact_tab_map",
+            "label": "Map",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_contact_map_info",
+            "label": "Info",
+            "name": "contact_map_info",
+            "type": "message",
+            "message": "The map embed code below is used on this Contact page only. If left blank, the Global Map from <strong>Theme Global Settings → Global Map</strong> will be used automatically.",
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_contact_map_override",
+            "label": "Map Embed Code (overrides Global Map)",
+            "name": "contact_map_override",
+            "type": "textarea",
+            "instructions": "Paste a Google Maps iframe embed code here to override the global map. Leave blank to use the global map.",
+            "rows": 4
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/template-contact.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Contact Page specific fields - all data editable here, not in Theme Global Settings",
+    "modified": 1749484200
+}
